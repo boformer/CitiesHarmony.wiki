@@ -29,7 +29,7 @@ That only happened in rare cases (to users who had Network Extensions 2 and olde
 
 The root issue is that the game's resolver doesn't check the assembly version, it just takes the first assembly with a somewhat matching name.
 
-We cannot change the behaviour of the game before our mods are loaded (in rabdom order), so we need to work around this issue:
+We cannot change the behaviour of the game before our mods are loaded (in random order), so we need to work around this issue:
 
 The new API.dll adds a reference to CitiesHarmony.Harmony Nuget package instead of Lib.Harmony. It's a Cities-specific fork of Harmony 2. It includes various adjustments for the outdated mono version of the game, but most importantly the assembly has a different name.
 
@@ -37,4 +37,4 @@ So once you have completed the upgrade steps above, your mod assembly will conta
 
 Because the names are different, the game's assembly resolver will never resolve it to a 1.x 0Harmony.dll.
 
-The Harmony mod provide the latest CitiesHarmony.Harmony.dll to the game, and everything will be fine...
+The Harmony mod provides the latest CitiesHarmony.Harmony.dll to the game, and everything will be fine...

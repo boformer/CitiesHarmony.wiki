@@ -5,6 +5,7 @@ The new mod release ships with a fork of Harmony that has a different assembly n
 This improvement only comes into effect when all mods that are using CitiesHarmony are updated to the latest version of the CitiesHarmony.API nuget package, **so please update your mods** :)
 
 Update steps:
+1) Uninstall the Lib.Harmony Nuget package (`Uninstall-Package Lib.Harmony`) if it is installed.
 1) Use the NuGet user interface or command line (`Update-Package CitiesHarmony.API`) to update the CitiesHarmony.API package in your project to version 2.0.0
 2) Double-check that your project does **NOT** reference the  `Lib.Harmony` NuGet package or local  `0Harmony.dll`s
 3) Check that your post build/deploy script does **NOT** copy  `CitiesHarmony.Harmony.dll` to the output directory. Do **NOT** publish it in the workshop (just like `0Harmony.dll` in the old version should not be published)
